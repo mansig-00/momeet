@@ -1,0 +1,32 @@
+# Python byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Environment & Secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Local SQLite database (contains runtime API settings & local meetings)
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Generated test/export outputs and user-uploaded audio files
+data/exports/
+data/audio/*
+!data/audio/.gitkeep
+data/test_output_mom.pdf
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
